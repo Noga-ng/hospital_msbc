@@ -1,0 +1,97 @@
+[
+  {
+    "code": "dashboard.view",
+    "label": "Consulter le tableau de bord",
+    "description": "Tableau de bord"
+  },
+  {
+    "code": "members.view",
+    "label": "Consulter les dossiers des membres",
+    "description": "Membres"
+  },
+  {
+    "code": "consultations.view",
+    "label": "Consulter les consultations et factures",
+    "description": "Consultations"
+  },
+  {
+    "code": "consultations.create",
+    "label": "Enregistrer une consultation",
+    "description": "Consultations"
+  },
+  {
+    "code": "catalogue.view",
+    "label": "Consulter les tarifs",
+    "description": "Catalogue"
+  },
+  {
+    "code": "catalogue.create",
+    "label": "Ajouter un tarif",
+    "description": "Catalogue"
+  },
+  {
+    "code": "catalogue.update",
+    "label": "Modifier un tarif",
+    "description": "Catalogue"
+  },
+  {
+    "code": "catalogue.delete",
+    "label": "Supprimer un tarif",
+    "description": "Catalogue"
+  },
+  {
+    "code": "reports.view",
+    "label": "Consulter les rapports",
+    "description": "Rapports et historique"
+  },
+  {
+    "code": "reports.create",
+    "label": "Enregistrer un rapport",
+    "description": "Rapports et historique"
+  },
+  {
+    "code": "history.view",
+    "label": "Consulter l’historique",
+    "description": "Rapports et historique"
+  },
+  {
+    "code": "users.view",
+    "label": "Consulter les utilisateurs",
+    "description": "Utilisateurs"
+  },
+  {
+    "code": "users.create",
+    "label": "Créer des utilisateurs",
+    "description": "Utilisateurs"
+  },
+  {
+    "code": "users.update",
+    "label": "Modifier des utilisateurs",
+    "description": "Utilisateurs"
+  },
+  {
+    "code": "users.status",
+    "label": "Activer ou désactiver les comptes",
+    "description": "Utilisateurs"
+  },
+  {
+    "code": "users.delete",
+    "label": "Supprimer des utilisateurs",
+    "description": "Utilisateurs"
+  },
+  {
+    "code": "permissions.view",
+    "label": "Consulter les permissions",
+    "description": "Permissions"
+  },
+  {
+    "code": "permissions.manage",
+    "label": "Attribuer les permissions",
+    "description": "Permissions"
+  },
+  {
+    "code": "facility.update",
+    "label": "Modifier les informations de l’établissement",
+    "description": "Établissement"
+  }
+]

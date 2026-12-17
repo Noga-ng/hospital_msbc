@@ -1,0 +1,233 @@
+.clinical-member-heading {
+  margin: 0 0 20px;
+  color: #183b35;
+}
+.clinical-member-heading h1 {
+  font-size: clamp(1.55rem, 3vw, 2.15rem);
+  font-weight: 750;
+}
+.clinical-member-heading p,
+.clinic-hint,
+.clinic-facility {
+  color: #536d65;
+  font-size: 0.9rem;
+}
+.clinic-catalogue,
+.clinic-visit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(255px, 0.8fr);
+  gap: 22px;
+  align-items: start;
+}
+.h-form.clinic-visit {
+  max-width: none;
+}
+.clinic-catalogue > *,
+.clinic-visit > * {
+  min-width: 0;
+}
+.clinic-title,
+.clinic-pieces summary,
+.clinic-filters,
+.clinic-search,
+.clinic-receipt-total {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.clinic-title,
+.clinic-receipt-total {
+  justify-content: space-between;
+}
+.clinic-title h2,
+.clinic-summary h2 {
+  margin: 0;
+}
+.clinic-title button {
+  padding: 9px;
+}
+.clinic-filters {
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+.h-toolbar.clinic-filters {
+  margin-top: 0;
+  padding-bottom: 4px;
+}
+.clinic-search {
+  flex: 1 1 200px;
+  min-width: 0;
+  position: relative;
+}
+.clinic-search svg {
+  position: absolute;
+  left: 12px;
+  color: #59766c;
+  pointer-events: none;
+}
+.clinic-search input {
+  width: 100%;
+  padding-left: 36px;
+}
+.clinic-kind {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.clinic-kind.soin {
+  background: #e7f5ee;
+  color: #126545;
+}
+.clinic-kind.medicament {
+  background: #eaf1fd;
+  color: #325c96;
+}
+.clinic-selected {
+  display: grid;
+  gap: 5px;
+}
+.clinic-catalog-form,
+.clinic-summary {
+  position: sticky;
+  top: 16px;
+}
+.clinic-summary {
+  border-top: 4px solid #147d68;
+}
+.clinic-facility {
+  margin: 4px 0 18px;
+}
+.clinic-summary dl {
+  margin: 0 0 20px;
+}
+.clinic-summary dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 0.95rem;
+}
+.clinic-summary dd,
+.clinic-amount {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.clinic-summary .clinic-total,
+.clinic-receipt-total {
+  margin-top: 8px;
+  padding: 14px 0;
+  border-top: 1px solid #cde0d7;
+  font-weight: 720;
+  font-size: 1.15rem;
+}
+.clinic-summary > .h-button {
+  width: 100%;
+}
+.clinic-receipt-total {
+  color: #156754;
+}
+.clinic-title .h-badge {
+  align-items: center;
+  gap: 4px;
+}
+.clinic-lines {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.clinic-lines li {
+  display: grid;
+  grid-template-columns: minmax(95px, 1fr) 76px auto auto;
+  gap: 12px;
+  align-items: center;
+  border-top: 1px solid #e5eeea;
+  padding: 12px 0;
+}
+.clinic-lines li > div {
+  overflow-wrap: anywhere;
+}
+.clinic-lines li small {
+  display: block;
+  margin-top: 4px;
+}
+.clinic-lines label.clinic-qty {
+  margin: 0;
+  font-size: 0.72rem;
+  gap: 3px;
+}
+.clinic-qty input,
+.clinic-lines li > button {
+  padding: 8px;
+}
+.clinic-pieces summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.clinic-pieces summary small {
+  margin-left: auto;
+}
+.clinic-pieces summary::before {
+  content: "▸";
+  color: #177660;
+}
+.clinic-pieces[open] summary::before {
+  content: "▾";
+}
+.clinic-empty > svg {
+  font-size: 1.75rem;
+  margin-bottom: 15px;
+  color: #147d68;
+}
+.clinic-empty p {
+  margin: 12px 0 18px;
+}
+.h-table .clinic-motif {
+  white-space: normal;
+  min-width: 140px;
+  max-width: 32ch;
+  overflow-wrap: anywhere;
+}
+.h-table a:has(svg) {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+@media (max-width: 1000px) {
+  .clinic-catalogue,
+  .clinic-visit {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .clinic-catalog-form,
+  .clinic-summary {
+    position: static;
+  }
+}
+@media (max-width: 540px) {
+  .clinic-visit .h-card,
+  .clinic-catalogue .h-card {
+    padding: 16px;
+  }
+  .clinic-title {
+    flex-wrap: wrap;
+  }
+  .clinic-lines li {
+    grid-template-columns: minmax(55px, 1fr) auto auto;
+    gap: 10px;
+  }
+  .clinic-lines li > div {
+    grid-column: 1 / -1;
+  }
+  .clinic-qty {
+    max-width: 78px;
+  }
+  .clinic-filters > select {
+    max-width: 100%;
+  }
+}
+
+.hospital-page .h-table-scroll {
+  position: relative;
+}

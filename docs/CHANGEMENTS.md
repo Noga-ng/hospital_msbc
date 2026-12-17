@@ -1,0 +1,67 @@
+# Inventaire des fichiers
+
+## Modifiés
+- `.env.example`
+- `API_HOSPITAL.md`
+- `README.md`
+- `src/App.tsx`
+- `src/Auth/AccessProvider.tsx`
+- `src/Auth/AdminAccess.tsx`
+- `src/Auth/AuthProvide.tsx`
+- `src/Auth/access.ts`
+- `src/Auth/session.ts`
+- `src/Response.ts`
+- `src/components/Administration/FormulaireUsers.tsx`
+- `src/components/Administration/PermissionsPage.tsx`
+- `src/components/Administration/UsersPage.tsx`
+- `src/components/Compte/Compte.tsx`
+- `src/components/Compte/PasswordChangeForm.tsx`
+- `src/components/Consultations/Catalogue.tsx`
+- `src/components/Consultations/ConsultationForm.tsx`
+- `src/components/Consultations/HistoriqueConsultations.tsx`
+- `src/components/Etablissement/CreateHospital.tsx`
+- `src/components/Historique/AutreHistorique.tsx`
+- `src/components/Hospital/Dashboard.tsx`
+- `src/components/Hospital/PrescriptionDetail.tsx`
+- `src/components/Hospital/Prescriptions.tsx`
+- `src/components/Hospital/Reports.tsx`
+- `src/components/Hospital/useResource.ts`
+- `src/components/Login/Login.tsx`
+- `src/components/Membres/Components/InfoModal.tsx`
+- `src/components/Membres/ConjointState.tsx`
+- `src/components/Membres/EnfantsState.tsx`
+- `src/components/Membres/MemberState.tsx`
+- `src/components/Membres/Membres.tsx`
+- `src/components/NavBar/NavBar.tsx`
+- `src/components/createUsers/createUsers.tsx`
+- `src/global.d.ts`
+- `src/service/admin/adminApi.ts`
+- `src/service/admin/contracts.ts`
+- `src/service/hospital/api.ts`
+- `src/service/hospital/catalogue.ts`
+- `src/service/hospital/contracts.ts`
+- `src/service/hospital/establishment.ts`
+- `src/service/passwordRules.ts`
+- `tests/browser.mjs`
+- `tests/consultations.test.mjs`
+- `tests/session.test.mjs`
+
+## Ajoutés
+- `audit.md`
+- `docs/permissions.catalogue.json`
+- `docs/permissions.modeles.json`
+- `docs/verification/browser.log`
+- `docs/verification/build.log`
+- `docs/verification/lint.log`
+- `docs/verification/syntaxe.json`
+- `docs/verification/typage-isole.log`
+- `docs/verification/unitaires.log`
+- `src/Auth/SessionLanding.tsx`
+- `src/Auth/policy.ts`
+- `src/service/Setups/photoPath.ts`
+- `tests/audit-msbc.test.mjs`
+- `tests/permissions.test.mjs`
+- `docs/CHANGEMENTS.md`
+
+## Exclus / supprimés
+- `.env`

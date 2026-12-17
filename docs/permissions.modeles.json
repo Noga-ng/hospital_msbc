@@ -1,0 +1,45 @@
+{
+  "accueil": {
+    "label": "Accueil / réception",
+    "codes": [
+      "members.view"
+    ]
+  },
+  "soignant": {
+    "label": "Personnel soignant",
+    "codes": [
+      "members.view",
+      "catalogue.view",
+      "consultations.view",
+      "consultations.create"
+    ]
+  },
+  "pharmacie": {
+    "label": "Pharmacie / gestion du catalogue",
+    "codes": [
+      "catalogue.view",
+      "catalogue.create",
+      "catalogue.update"
+    ]
+  },
+  "gestion": {
+    "label": "Gestion / secrétariat",
+    "codes": [
+      "members.view",
+      "consultations.view",
+      "dashboard.view",
+      "reports.view",
+      "reports.create",
+      "history.view"
+    ]
+  },
+  "responsable": {
+    "label": "Responsable du personnel",
+    "codes": [
+      "users.view",
+      "users.update",
+      "users.status",
+      "permissions.view"
+    ]
+  }
+}
